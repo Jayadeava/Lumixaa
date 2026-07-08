@@ -1,0 +1,21 @@
+{
+    "overall_score": 9.5,
+    "overall_comments": [
+        "Overall cinematic quality is excellent."
+    ],
+    "scenes": [
+        {
+            "scene": 1,
+            "score": 9.2,
+            "strengths": [
+                "Beautiful opening composition"
+            ],
+            "issues": [
+                "Missing camera lens"
+            ],
+            "suggestions": [
+                "Specify 35mm cinematic lens."
+            ]
+        }
+    ]
+}

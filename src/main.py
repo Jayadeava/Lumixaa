@@ -1,16 +1,25 @@
-from src.ai.gemini_client import GeminiClient
+from pathlib import Path
+
 from src.config.settings import GEMINI_API_KEY
+from src.core.director import Director
 
 
 def main():
 
-    client = GeminiClient(GEMINI_API_KEY)
+    project_root = Path(__file__).resolve().parents[1]
 
-    result = client.generate(
-        "Reply with exactly: Hello Lumixaa!"
-    )
+    lyrics = (
+        project_root /
+        "lyrics.txt"
+    ).read_text(encoding="utf-8")
 
-    print(result)
+    director = Director(GEMINI_API_KEY)
+
+    storyboard = director.generate_storyboard(lyrics)
+
+    director.save_storyboard(storyboard)
+
+    print("✅ Storyboard generated successfully")
 
 
 if __name__ == "__main__":
