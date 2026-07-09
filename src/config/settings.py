@@ -22,3 +22,4 @@ if not VENICE_API_KEY:
 
 DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
 DEFAULT_VENICE_MODEL = "llama-3.3-70b"
+DEFAULT_IMAGE_MODEL = "z-image-turbo"
